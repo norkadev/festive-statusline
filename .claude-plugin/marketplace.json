@@ -1,0 +1,14 @@
+{
+	"name": "festive-plugins",
+	"description": "Seasonal and holiday plugins for Claude Code.",
+	"owner": {
+		"name": "norkadev"
+	},
+	"plugins": [
+		{
+			"name": "festive-statusline",
+			"source": "./",
+			"description": "Animated seasonal and holiday ASCII status line for Claude Code."
+		}
+	]
+}
