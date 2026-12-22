@@ -4,7 +4,7 @@ LIGHTS = ("255;67;82", GOLD, "80;157;255", WHITE)
 GREEN = "48;211;124"
 
 
-def render(frame: int, model: str, folder: str) -> str:
+def render(frame: int, model: str, folder: str, language: str = "es") -> str:
     rows = canvas()
     # Un copo visible conserva la sangría aunque se recorte cada línea.
     for y, row in enumerate(rows):
@@ -26,4 +26,4 @@ def render(frame: int, model: str, folder: str) -> str:
             rows[y][x] = color(char, rgb)
     for x in range(5, 8):
         rows[4][x] = color("|", "188;122;70")
-    return finish(rows, "Feliz Navidad 🎄", GOLD, model, folder)
+    return finish(rows, "Feliz Navidad 🎄", GOLD, model, folder, language)

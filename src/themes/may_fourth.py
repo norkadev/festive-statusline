@@ -3,7 +3,7 @@ from . import CYAN, GOLD, WHITE, canvas, color, finish
 RED = "255;70;88"
 
 
-def render(frame: int, model: str, folder: str) -> str:
+def render(frame: int, model: str, folder: str, language: str = "es") -> str:
     rows = canvas()
     phase = frame % 8
     for y, row in enumerate(rows):
@@ -20,4 +20,4 @@ def render(frame: int, model: str, folder: str) -> str:
     distance = 1 + phase % 4
     for side in (-1, 1):
         rows[2][6 + side * distance] = color("*+·."[distance - 1], GOLD)
-    return finish(rows, "May the Fourth be with you!", GOLD, model, folder)
+    return finish(rows, "May the Fourth be with you!", GOLD, model, folder, language)

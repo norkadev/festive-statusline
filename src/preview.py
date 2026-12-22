@@ -8,6 +8,9 @@ from datetime import date
 
 sys.dont_write_bytecode = True
 from calendar_engine import EXACT, get_theme
+from main import preferences
+
+LANGUAGE = preferences()[2]
 
 DATES = sorted(date(2026, m, d) for m, d in [*EXACT, (9, 13), (12, 25)])
 DATES.append(date(2026, 6, 15))
@@ -19,7 +22,7 @@ def preview(frame, page=0, size=3, compare=True):
     title = f"Original   {page + 1}/{pages}"
     lines = [title.ljust(46) + "Sin espacios iniciales" if compare else title]
     for day in DATES[page * size:(page + 1) * size]:
-        output = get_theme(day).render(frame, "Opus", "demo")
+        output = get_theme(day).render(frame, "Opus", "demo", LANGUAGE)
         for line in output.splitlines():
             lines.append(line + ("\x1b[47G" + line.lstrip() if compare else ""))
         lines.append("")

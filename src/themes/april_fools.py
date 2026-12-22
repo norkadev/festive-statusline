@@ -1,7 +1,7 @@
 from . import CYAN, canvas, draw, finish
 
 
-def render(frame: int, model: str, folder: str) -> str:
+def render(frame: int, model: str, folder: str, language: str = "es") -> str:
     rows = canvas()
     joke = frame % 8 >= 4
     rgb = CYAN if joke else "255;98;90"
@@ -10,4 +10,4 @@ def render(frame: int, model: str, folder: str) -> str:
                               "+-------+", " OK  " if joke else "ERROR")):
         draw(rows, y, line, rgb)
     greeting = "¡Era broma!" if joke else "Error de compilación ;)"
-    return finish(rows, greeting, rgb, model, folder)
+    return finish(rows, greeting, rgb, model, folder, language)

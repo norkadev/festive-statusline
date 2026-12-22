@@ -1,93 +1,114 @@
 # festive-statusline
 
-Barra animada de cinco líneas para Claude Code. Requiere Python 3.7 o posterior y una terminal UTF-8 con color de 24 bits y símbolos de ancho ambiguo configurados a una celda. No requiere paquetes externos.
+**English** · [Español](README.es.md)
 
-[Ver las 15 animaciones](#calendario-y-animaciones)
+A five-line animated status line for Claude Code. Follow the local calendar or keep your favorite animation year-round. The current model and project folder stay visible alongside the animation.
 
-## Instalación
+[Browse all 15 animations](#calendar-and-animations) · [Customize your status line](#preferences)
 
-En Claude Code 2.1.275 o posterior, instala el plugin desde el marketplace y ejecuta `/festive-statusline:setup` para configurar `~/.claude/settings.json`.
+## Installation
 
-```sh
+Use Claude Code 2.1.275 or later, Python 3.7 or later and a UTF-8 terminal with true color and single-cell ambiguous-width symbols. No third-party Python packages are required.
+
+Run these commands one at a time in Claude Code.
+
+```text
 /plugin install festive-statusline --marketplace norkadev/festive-statusline
+/festive-statusline:setup
 ```
 
-## Actualización desde el marketplace
+Setup detects Python on Windows, macOS and Linux and configures the user-level `statusLine` in `~/.claude/settings.json`. Save your previous status line if you want to restore it later.
 
-En PowerShell u otra terminal, fuera de Claude Code, ejecuta estos comandos en orden.
+## Updates
+
+Run these commands in your terminal outside Claude Code.
 
 ```sh
 claude plugin marketplace update festive-plugins
 claude plugin update festive-statusline@festive-plugins
 ```
 
-Después, dentro de Claude Code, ejecuta cada comando por separado.
+Then run these commands separately in Claude Code to refresh the installed path.
 
 ```text
 /reload-plugins
 /festive-statusline:setup
 ```
 
-El último paso actualiza la ruta de la barra en `~/.claude/settings.json` para que use la versión recién instalada.
+## Preferences
 
-## Activación local
+Create an optional UTF-8 file named `~/.claude/festive-statusline.json`. If you set `CLAUDE_CONFIG_DIR`, put the file in that directory instead. Changes take effect on the next refresh.
 
-Desde la carpeta que contiene el directorio del plugin, inicia Claude Code con este comando.
-
-```sh
-claude --plugin-dir ./festive-statusline
+```json
+{
+  "language": "auto",
+  "theme": "auto",
+  "disabled": ["april_fools", "halloween"]
+}
 ```
 
-En la sesión escribe `/festive-statusline:setup`. El comando configura `~/.claude/settings.json` para todas tus sesiones. Si ya usas otra barra, guarda su configuración para poder restaurarla. Repite el comando si mueves el plugin. En Windows verifica que `python3 --version` abre un intérprete real. Si solo tienes `py -3`, pide a Claude que sustituya `python3` por `py -3` durante la configuración.
+- **Language.** Choose `es` or `en` for greetings. With `auto`, Spanish locales get Spanish greetings and all other locales get English.
+- **Fixed animation.** Set `theme` to `"may_fourth"` for lightsabers all year. A fixed theme overrides both the calendar and the disabled list. Use `"default"` for the wave or `"auto"` to follow the calendar.
+- **Holidays.** In automatic mode, the wave replaces any theme listed in `disabled`. Remove an ID to re-enable it or set the list to `[]` to enable all holidays.
 
-## Calendario y animaciones
+Missing or invalid JSON restores automatic selection with all holidays enabled. The status line processes model and folder names locally and sends no data to a server.
 
-El plugin elige el tema según la fecha local. Los GIF muestran un ciclo completo de cada animación con el modelo y la carpeta de ejemplo.
+## Calendar and animations
 
-| Fecha | Tema | Vista previa |
+The GIFs show one cycle at 500 ms per frame. Claude Code requests a refresh every second and on session events.
+
+| Local date | Theme and ID | Preview |
 | --- | --- | --- |
-| 1 de enero | Año Nuevo | ![Fuegos artificiales](docs/previews/new_year.gif) |
-| 6 de enero | Día de Reyes | ![Corona con joyas brillantes](docs/previews/epiphany.gif) |
-| 14 de febrero | San Valentín | ![Corazón que late](docs/previews/valentine.gif) |
-| 14 de marzo | Día de Pi | ![Decimales de pi en movimiento](docs/previews/pi_day.gif) |
-| 17 de marzo | San Patricio | ![Trébol con destellos](docs/previews/patrick.gif) |
-| 1 de abril | April Fools | ![Error de compilación simulado](docs/previews/april_fools.gif) |
-| 22 de abril | Día de la Tierra | ![Globo terráqueo en rotación](docs/previews/earth.gif) |
-| 4 de mayo | May the Fourth be with you! | ![Sables de luz cruzados](docs/previews/may_fourth.gif) |
-| 5 de mayo | Revenge of the Fifth | ![Rayos rojos](docs/previews/may_fifth.gif) |
-| 13 de septiembre (12 en años bisiestos) | Día del Programador | ![Lluvia de código binario](docs/previews/programmer.gif) |
-| 31 de octubre | Halloween | ![Calabaza que parpadea](docs/previews/halloween.gif) |
-| 2 de noviembre | Día de Muertos | ![Calavera con flores de colores](docs/previews/dead.gif) |
-| 1 al 30 de diciembre | Navidad | ![Árbol con luces y nieve](docs/previews/christmas.gif) |
-| 31 de diciembre | Nochevieja | ![Cuenta regresiva de 10 a 0 en bucle](docs/previews/new_year_eve.gif) |
-| Resto del año | Claude Code | ![Onda azul](docs/previews/default.gif) |
+| January 1 | New Year<br>`new_year` | ![New Year](docs/previews/en/new_year.gif) |
+| January 6 | Three Kings Day<br>`epiphany` | ![Three Kings Day](docs/previews/en/epiphany.gif) |
+| February 14 | Valentine's Day<br>`valentine` | ![Valentine's Day](docs/previews/en/valentine.gif) |
+| March 14 | Pi Day<br>`pi_day` | ![Pi Day](docs/previews/en/pi_day.gif) |
+| March 17 | St. Patrick's Day<br>`patrick` | ![St. Patrick's Day](docs/previews/en/patrick.gif) |
+| April 1 | April Fools (simulated error)<br>`april_fools` | ![April Fools (simulated error)](docs/previews/en/april_fools.gif) |
+| April 22 | Earth Day<br>`earth` | ![Earth Day](docs/previews/en/earth.gif) |
+| May 4 | May the Fourth<br>`may_fourth` | ![May the Fourth](docs/previews/en/may_fourth.gif) |
+| May 5 | Revenge of the Fifth<br>`may_fifth` | ![Revenge of the Fifth](docs/previews/en/may_fifth.gif) |
+| September 13 (12 in leap years) | Programmer's Day<br>`programmer` | ![Programmer's Day](docs/previews/en/programmer.gif) |
+| October 31 | Halloween<br>`halloween` | ![Halloween](docs/previews/en/halloween.gif) |
+| November 2 | Day of the Dead<br>`dead` | ![Day of the Dead](docs/previews/en/dead.gif) |
+| December 1–30 | Christmas<br>`christmas` | ![Christmas](docs/previews/en/christmas.gif) |
+| December 31 | New Year's Eve (looping countdown)<br>`new_year_eve` | ![New Year's Eve (looping countdown)](docs/previews/en/new_year_eve.gif) |
+| Other dates | Claude Code wave<br>`default` | ![Claude Code wave](docs/previews/en/default.gif) |
 
-El reloj avanza un fotograma cada 500 ms. Cada ejecución imprime una sola imagen. [Claude Code](https://claude.com) solicita una actualización cada segundo y también ante eventos de la sesión.
+## Local preview
 
-## Vista previa local
+From the repository root, run `python src/preview.py` on Windows or `python3 src/preview.py` on macOS and Linux. Claude Code is optional. The gallery shows every theme regardless of your calendar preferences. Use a terminal with at least 90 columns and 19 rows to compare the original and trimmed output side by side.
 
-Desde la raíz del repositorio, abre una terminal de al menos 90 columnas y 19 filas. En Windows ejecuta `python src/preview.py` y en macOS o Linux usa `python3 src/preview.py`. No necesitas Claude Code.
+Pages rotate every 12 seconds. On Windows, press 1–5 to hold a page or 0 to resume. Press Ctrl+C to exit. Append a frame number for a still preview, such as `python src/preview.py 3`.
 
-Los 15 temas rotan en cinco páginas cada 12 segundos. En Windows pulsa una tecla del 1 al 5 para fijar una página y 0 para reanudar la rotación. La columna derecha simula el recorte de espacios iniciales y se oculta en terminales estrechas. Pulsa Ctrl+C para salir. Para ver un fotograma fijo, añade su número, por ejemplo `python src/preview.py 3`.
-
-Desde la raíz del plugin, en Bash o Zsh, prueba estas cinco fechas.
+To test a specific date in automatic mode, pass `FESTIVE_DATE` in YYYY-MM-DD format. A missing or invalid date uses the local clock.
 
 ```sh
-for day in 2026-12-25 2026-01-01 2026-01-06 2026-05-04 2026-06-15; do
-  echo '{"model":{"display_name":"Claude"},"cwd":"/demo"}' | FESTIVE_DATE="$day" python3 src/main.py
-done
+echo '{"cwd":"/demo"}' | FESTIVE_DATE=2026-12-25 python3 src/main.py
 ```
 
-En PowerShell, prueba una fecha y quita la variable al terminar.
+To load a local checkout, run `claude --plugin-dir ./festive-statusline` from its parent folder and invoke `/festive-statusline:setup`. Run setup again if you move the folder. To turn off the status line, restore the old `statusLine` setting or remove that key.
 
-```powershell
-$env:FESTIVE_DATE = '2026-12-25'
-'{"cwd":"C:/demo"}' | python3 src/main.py
-Remove-Item Env:FESTIVE_DATE
-```
+## Try three configurations
 
-Si la fecha falta o es inválida, se usa la fecha local. Para desactivar la barra, restaura el valor anterior de `statusLine` o elimina esa clave del archivo de configuración.
+The plugin has no separate account or service. Save each example individually in the preferences file, then refresh the status line. The same examples work with the demo input above dated December 25.
 
-## Licencia
+| Preferences | Expected result |
+| --- | --- |
+| `{"language":"en","theme":"christmas"}` | A tree with “Merry Christmas” on any date |
+| `{"language":"es","theme":"valentine"}` | A beating heart with “Feliz San Valentín” |
+| `{"theme":"auto","disabled":["christmas"]}` | The regular wave instead of the Christmas tree on December 25 |
+
+## Troubleshooting and support
+
+- **Missing bar after an update?** Run `/reload-plugins` and `/festive-statusline:setup` to refresh the path. If Python is missing, install Python 3.7+ and restart your terminal before setup.
+- **Unexpected greeting or date?** Check the JSON syntax, theme ID, system locale and `FESTIVE_DATE`. A fixed theme overrides the date.
+- **Misaligned symbols?** Try a monospaced font with ambiguous characters set to one cell and compare with the local preview.
+
+For product or security concerns, contact [norkadev](https://github.com/norkadev) through [GitHub Issues](https://github.com/norkadev/festive-statusline/issues). Keep reports free of secrets, private paths and exploit details. For sensitive issues, request a private follow-up.
+
+**Privacy.** The renderer reads session JSON from standard input to display the model and folder name. It reads local preferences, date and locale. It does not log session data, access chat history, send telemetry or contact external services. Setup reads and updates the local Claude Code settings as described above.
+
+## License
 
 [MIT](LICENSE)

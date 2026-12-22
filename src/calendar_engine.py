@@ -13,7 +13,18 @@ EXACT = {
 }
 
 
-def get_theme(date):
+THEMES = {theme.__name__.split(".")[-1]: theme
+          for theme in (*EXACT.values(), christmas, programmer, default)}
+
+
+def get_theme(date, theme="auto", disabled=()):
+    if theme in THEMES:
+        return THEMES[theme]
+    scheduled = scheduled_theme(date)
+    return default if scheduled.__name__.split(".")[-1] in disabled else scheduled
+
+
+def scheduled_theme(date):
     if date.month == 9 and date.day == (12 if isleap(date.year) else 13):
         return programmer
     exact = EXACT.get((date.month, date.day))

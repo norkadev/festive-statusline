@@ -1,7 +1,7 @@
 from . import CYAN, canvas, color, draw, finish
 
 
-def render(frame: int, model: str, folder: str) -> str:
+def render(frame: int, model: str, folder: str, language: str = "es") -> str:
     rows = canvas()
     green = "81;225;128"
     for y, land in enumerate(("0011100011110000", "1111000001100111", "0110001100000011")):
@@ -12,4 +12,4 @@ def render(frame: int, model: str, folder: str) -> str:
                                                         green if solid else "72;151;255")
     draw(rows, 0, ".---.", CYAN)
     draw(rows, 4, "'---'", CYAN)
-    return finish(rows, "Día de la Tierra", green, model, folder)
+    return finish(rows, "Día de la Tierra", green, model, folder, language)

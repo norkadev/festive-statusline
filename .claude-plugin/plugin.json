@@ -1,10 +1,11 @@
 {
 	"name": "festive-statusline",
-	"version": "1.1.0",
+	"version": "1.2.0",
 	"description": "Animated seasonal and holiday ASCII status line for Claude Code.",
 	"author": {
 		"name": "norkadev"
 	},
+	"repository": "https://github.com/norkadev/festive-statusline",
 	"license": "MIT",
 	"icon": ".claude-plugin/icon.png"
 }

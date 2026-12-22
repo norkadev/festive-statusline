@@ -3,7 +3,7 @@ from . import CYAN, GOLD, PINK, WHITE, canvas, color, finish
 PALETTE = (GOLD, CYAN, PINK)
 
 
-def render(frame: int, model: str, folder: str) -> str:
+def render(frame: int, model: str, folder: str, language: str = "es") -> str:
     rows = canvas()
     for index, center in enumerate((3, 9)):
         cycle, phase = divmod(frame + index * 3, 7)
@@ -22,4 +22,4 @@ def render(frame: int, model: str, folder: str) -> str:
                     rows[y][x] = color("+✦·."[phase - 3], rgb)
             if phase < 5:
                 rows[2][center] = color("★", WHITE)
-    return finish(rows, "¡Feliz Año Nuevo! 🎆", GOLD, model, folder)
+    return finish(rows, "¡Feliz Año Nuevo! 🎆", GOLD, model, folder, language)

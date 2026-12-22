@@ -7,7 +7,7 @@ CROWN = ("      ★      ",
          "  +=======+  ")
 
 
-def render(frame: int, model: str, folder: str) -> str:
+def render(frame: int, model: str, folder: str, language: str = "es") -> str:
     rows = canvas()
     for y, line in enumerate(CROWN):
         for x, char in enumerate(line):
@@ -21,4 +21,4 @@ def render(frame: int, model: str, folder: str) -> str:
             elif y == 4 and x == 3 + frame % 7:
                 rgb = WHITE
             rows[y][x] = color(char, rgb)
-    return finish(rows, "Feliz Día de Reyes 👑", GOLD, model, folder)
+    return finish(rows, "Feliz Día de Reyes 👑", GOLD, model, folder, language)
