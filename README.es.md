@@ -1,5 +1,10 @@
 # festive-statusline
 
+[![GitHub Release](https://img.shields.io/github/v/release/norkadev/festive-statusline?color=2ea44f)](https://github.com/norkadev/festive-statusline/releases/latest)
+[![MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![Claude Code 2.1.275+](https://img.shields.io/badge/Claude_Code-2.1.275%2B-d97757)](https://code.claude.com/docs/en/plugins)
+[![Python 3.7+](https://img.shields.io/badge/Python-3.7%2B-3776ab)](https://www.python.org/downloads/)
+
 [English](README.md) · **Español**
 
 Barra animada de cinco líneas para Claude Code. Requiere Python 3.7 o posterior y una terminal UTF-8 con color de 24 bits y símbolos de ancho ambiguo configurados a una celda. No requiere paquetes externos.

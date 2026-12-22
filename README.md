@@ -1,5 +1,10 @@
 # festive-statusline
 
+[![GitHub Release](https://img.shields.io/github/v/release/norkadev/festive-statusline?color=2ea44f)](https://github.com/norkadev/festive-statusline/releases/latest)
+[![MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![Claude Code 2.1.275+](https://img.shields.io/badge/Claude_Code-2.1.275%2B-d97757)](https://code.claude.com/docs/en/plugins)
+[![Python 3.7+](https://img.shields.io/badge/Python-3.7%2B-3776ab)](https://www.python.org/downloads/)
+
 **English** · [Español](README.es.md)
 
 A five-line animated status line for Claude Code. Follow the local calendar or keep your favorite animation year-round. The current model and project folder stay visible alongside the animation.
