@@ -6,8 +6,13 @@ GREEN = "48;211;124"
 
 def render(frame: int, model: str, folder: str) -> str:
     rows = canvas()
-    for x, offset in ((0, 1), (2, 4), (10, 2), (12, 0)):
+    # Un copo visible conserva la sangría aunque se recorte cada línea.
+    for y, row in enumerate(rows):
+        row[0] = color("+" if y == (frame + 1) % 5 else ".", "170;218;255")
+    for x, offset in ((2, 4), (10, 2), (12, 0)):
         y = (frame + offset) % 5
+        if y == 3 and x in (2, 10):
+            continue
         rows[y][x] = color("_·+."[(frame + x + y) % 4], "170;218;255")
 
     rows[0][6] = color("★✦"[(frame // 2) % 2], GOLD)
