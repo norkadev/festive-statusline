@@ -1,4 +1,4 @@
-# festive-statusline
+# [![Festive Statusline para Claude Code — Navidad, Año Nuevo, San Valentín, 4 de mayo y Halloween](docs/banner-es.gif)](#calendario-y-animaciones)
 
 [![GitHub Release](https://img.shields.io/github/v/release/norkadev/festive-statusline?color=2ea44f)](https://github.com/norkadev/festive-statusline/releases/latest)
 [![MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
@@ -7,11 +7,13 @@
 
 [English](README.md) · **Español**
 
-Barra animada de cinco líneas para Claude Code. Requiere Python 3.7 o posterior y una terminal UTF-8 con color de 24 bits y símbolos de ancho ambiguo configurados a una celda. No requiere paquetes externos.
+Una barra animada de cinco líneas para Claude Code. Sigue el calendario local o elige tu animación favorita para todo el año. El modelo y la carpeta del proyecto permanecen visibles junto a la animación.
 
-[Ver las 15 animaciones](#calendario-y-animaciones)
+[Instalar](#instalación) · [Ver las 15 animaciones](#calendario-y-animaciones) · [Personalizar la barra](#preferencias)
 
 ## Instalación
+
+Requiere Python 3.7 o posterior y una terminal UTF-8 con color de 24 bits y símbolos de ancho ambiguo configurados a una celda. No requiere paquetes externos.
 
 En Claude Code 2.1.275 o posterior, instala el plugin desde el marketplace y ejecuta `/festive-statusline:setup` para configurar `~/.claude/settings.json`.
 

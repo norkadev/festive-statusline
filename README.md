@@ -1,4 +1,4 @@
-# festive-statusline
+# [![Festive Statusline for Claude Code — Christmas, New Year, Valentine's Day, May the Fourth and Halloween](docs/banner-en.gif)](#calendar-and-animations)
 
 [![GitHub Release](https://img.shields.io/github/v/release/norkadev/festive-statusline?color=2ea44f)](https://github.com/norkadev/festive-statusline/releases/latest)
 [![MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
@@ -9,7 +9,7 @@
 
 A five-line animated status line for Claude Code. Follow the local calendar or keep your favorite animation year-round. The current model and project folder stay visible alongside the animation.
 
-[Browse all 15 animations](#calendar-and-animations) · [Customize your status line](#preferences)
+[Install](#installation) · [Browse all 15 animations](#calendar-and-animations) · [Customize your status line](#preferences)
 
 ## Installation
 
