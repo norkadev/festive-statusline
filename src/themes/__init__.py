@@ -16,7 +16,19 @@ def canvas():
 
 
 def finish(rows, greeting, rgb, model, folder):
+    # Mantener el margen incluso si el cliente recorta cada línea.
+    for row in rows:
+        if row[0] == " ":
+            row[0] = color(".", "101;126;161")
     lines = ["".join(row) for row in rows]
     lines[0] += "   \x1b[1m" + color(greeting, rgb)
     lines[1] += f"   \x1b[2m{model} · {folder}{RESET}"
     return "\n".join(lines)
+
+
+def draw(rows, y, text, rgb):
+    """Centra una línea de arte de ancho impar en el lienzo."""
+    start = (13 - len(text)) // 2
+    for x, char in enumerate(text, start):
+        if char != " ":
+            rows[y][x] = color(char, rgb)
