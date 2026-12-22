@@ -1,5 +1,6 @@
 # [![Festive Statusline for Claude Code — Christmas, New Year, Valentine's Day, May the Fourth and Halloween](docs/banner-en.gif)](#calendar-and-animations)
 
+[![Listed on ClaudePluginHub](https://www.claudepluginhub.com/badge/norkadev-festive-statusline)](https://www.claudepluginhub.com/plugins/norkadev-festive-statusline?ref=badge)
 [![GitHub Release](https://img.shields.io/github/v/release/norkadev/festive-statusline?color=2ea44f)](https://github.com/norkadev/festive-statusline/releases/latest)
 [![MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![Claude Code 2.1.275+](https://img.shields.io/badge/Claude_Code-2.1.275%2B-d97757)](https://code.claude.com/docs/en/plugins)
