@@ -5,6 +5,8 @@
 [![MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![Claude Code 2.1.275+](https://img.shields.io/badge/Claude_Code-2.1.275%2B-d97757)](https://code.claude.com/docs/en/plugins)
 [![Python 3.7+](https://img.shields.io/badge/Python-3.7%2B-3776ab)](https://www.python.org/downloads/)
+[![Buy me a coffee on Ko-fi](https://img.shields.io/badge/Buy_me_a_coffee-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/norkadev)
+[![Sponsor me on GitHub](https://img.shields.io/badge/Sponsor_on_GitHub-24292f?logo=githubsponsors&logoColor=EA4AAA)](https://github.com/sponsors/norkadev)
 
 **English** · [Español](README.es.md)
 
@@ -114,6 +116,12 @@ The plugin has no separate account or service. Save each example individually in
 For product or security concerns, contact [norkadev](https://github.com/norkadev) through [GitHub Issues](https://github.com/norkadev/festive-statusline/issues). Keep reports free of secrets, private paths and exploit details. For sensitive issues, request a private follow-up.
 
 **Privacy.** The renderer reads session JSON from standard input to display the model and folder name. It reads local preferences, date and locale. It does not log session data, access chat history, send telemetry or contact external services. Setup reads and updates the local Claude Code settings as described above.
+
+## ☕ Buy me a coffee
+
+It started with a Christmas tree. Now there are 15 animations. Who knows what one more coffee might inspire? 🎄
+
+[Buy me a coffee on Ko-fi](https://ko-fi.com/norkadev) or [support my work on GitHub Sponsors](https://github.com/sponsors/norkadev) with a one-time or monthly contribution.
 
 ## License
 

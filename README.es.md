@@ -5,6 +5,8 @@
 [![MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![Claude Code 2.1.275+](https://img.shields.io/badge/Claude_Code-2.1.275%2B-d97757)](https://code.claude.com/docs/en/plugins)
 [![Python 3.7+](https://img.shields.io/badge/Python-3.7%2B-3776ab)](https://www.python.org/downloads/)
+[![Invítame un café en Ko-fi](https://img.shields.io/badge/Inv%C3%ADtame_un_caf%C3%A9-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/norkadev)
+[![Patrocíname en GitHub](https://img.shields.io/badge/Patroc%C3%ADname_en_GitHub-24292f?logo=githubsponsors&logoColor=EA4AAA)](https://github.com/sponsors/norkadev)
 
 [English](README.md) · **Español**
 
@@ -135,6 +137,12 @@ El plugin funciona sin cuenta ni servicio propio. Guarda cada ejemplo por separa
 Para consultas de uso o seguridad, contacta con [norkadev](https://github.com/norkadev) mediante [GitHub Issues](https://github.com/norkadev/festive-statusline/issues). Evita publicar secretos, rutas privadas o detalles de explotación. Para asuntos sensibles, solicita una conversación privada.
 
 **Privacidad.** La barra lee el JSON de sesión por la entrada estándar para mostrar el modelo y el nombre de la carpeta. Consulta las preferencias, la fecha y el idioma locales. No registra datos de sesión, accede al historial de conversaciones ni envía telemetría. La configuración lee y actualiza los ajustes locales de Claude Code.
+
+## ☕ Invítame un café
+
+Todo empezó con un arbolito de Navidad y ya van 15 animaciones. ¿Qué se me ocurrirá con otro café? 🎄
+
+[Invítame un café en Ko-fi](https://ko-fi.com/norkadev) o [apoya mi trabajo en GitHub Sponsors](https://github.com/sponsors/norkadev) con un aporte único o mensual.
 
 ## Licencia
 
